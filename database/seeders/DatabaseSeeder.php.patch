@@ -1,0 +1,2 @@
+Panggil seeder demo dari run() DatabaseSeeder:
+$this->call(AgriSenseSeeder::class);

@@ -1,0 +1,21 @@
+{
+    "name": "nwidart/sensor",
+    "description": "AgriSense Sensor module",
+    "authors": [
+        {
+            "name": "AgriSense",
+            "email": "admin@agrisense.test"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Sensor\\": ""
+        }
+    }
+}

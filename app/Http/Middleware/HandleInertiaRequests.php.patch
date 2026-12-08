@@ -1,0 +1,7 @@
+// PATCH: gabungkan ke method share() milik starter kit, jangan mengganti seluruh class.
+// Tambahkan key berikut ke array yang dikembalikan:
+'auth' => [
+    'user' => fn () => $request->user()
+        ? $request->user()->only('id', 'name', 'email', 'role')
+        : null,
+],

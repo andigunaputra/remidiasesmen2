@@ -1,0 +1,9 @@
+// PATCH untuk app/Models/User.php
+// Tambahkan 'role' ke array $fillable yang sudah ada. Jangan menghapus fillable lain.
+'role',
+
+// Tambahkan method berikut di dalam class User:
+public function laporans()
+{
+    return $this->hasMany(\Modules\Laporan\Models\Laporan::class);
+}

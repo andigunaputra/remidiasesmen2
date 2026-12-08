@@ -1,0 +1,11 @@
+{
+  "name": "Laporan",
+  "alias": "laporan",
+  "description": "AgriSense Laporan module",
+  "keywords": [],
+  "priority": 0,
+  "providers": [
+    "Modules\\Laporan\\Providers\\LaporanServiceProvider"
+  ],
+  "files": []
+}

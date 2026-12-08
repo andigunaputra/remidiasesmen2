@@ -1,0 +1,21 @@
+{
+    "name": "nwidart/laporan",
+    "description": "AgriSense Laporan module",
+    "authors": [
+        {
+            "name": "AgriSense",
+            "email": "admin@agrisense.test"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Laporan\\": ""
+        }
+    }
+}
